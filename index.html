@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eternize Demo - Veja Como Funciona</title>
+    <link rel="stylesheet" href="css/demo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Demo Banner -->
+    <div class="demo-banner">
+        <div class="container">
+            <span class="demo-icon">🎯</span>
+            <span class="demo-text">Modo Demonstração - Explore todas as funcionalidades</span>
+            <button class="demo-reset" onclick="resetDemo()">🔄 Resetar Demo</button>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="index.html" class="logo">✨ Eternize Demo</a>
+                <ul class="nav-menu">
+                    <li><a href="#funcionalidades">Funcionalidades</a></li>
+                    <li><a href="#eventos-demo">Eventos Demo</a></li>
+                    <li><a href="#como-usar">Como Usar</a></li>
+                    <li><a href="evento-demo.html" class="btn-nav">Ver Evento Demo</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-badge">🎯 Demonstração Interativa</span>
+                <h1 class="hero-title">Explore o Eternize v3 em Ação</h1>
+                <p class="hero-subtitle">Teste todas as funcionalidades sem precisar instalar nada. Veja como funciona o sistema completo de eventos com QR Code e convites personalizados.</p>
+                <div class="hero-cta">
+                    <a href="evento-demo.html" class="btn btn-primary">🎉 Ver Evento Demo</a>
+                    <a href="convite-demo.html" class="btn btn-secondary">🎨 Criar Convite</a>
+                    <a href="dashboard-demo.html" class="btn btn-secondary">📊 Dashboard</a>
+                </div>
+                <div class="hero-note">
+                    <p>💡 <strong>Dica:</strong> Todos os dados são salvos no seu navegador. Você pode testar à vontade!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Funcionalidades -->
+    <section id="funcionalidades" class="features-demo">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">O Que Você Pode Testar</span>
+                <h2>Funcionalidades Disponíveis</h2>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Criar Eventos</h3>
+                    <p>Crie eventos de demonstração com nome, data e tema personalizado.</p>
+                    <a href="criar-evento-demo.html" class="feature-link">Testar →</a>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">📸</div>
+                    <h3>Upload de Fotos</h3>
+                    <p>Teste o sistema de upload com fotos de exemplo ou suas próprias fotos.</p>
+                    <a href="evento-demo.html" class="feature-link">Testar →</a>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🖼️</div>
+                    <h3>Galeria Automática</h3>
+                    <p>Veja como as fotos aparecem em tempo real na galeria do evento.</p>
+                    <a href="evento-demo.html#galeria" class="feature-link">Testar →</a>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>10 Presets de Convites</h3>
+                    <p>Explore todos os 10 designs profissionais de convites personalizáveis.</p>
+                    <a href="convite-demo.html" class="feature-link">Testar →</a>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">📥</div>
+                    <h3>Download PNG/PDF</h3>
+                    <p>Baixe convites em alta qualidade prontos para impressão.</p>
+                    <a href="convite-demo.html" class="feature-link">Testar →</a>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Dashboard</h3>
+                    <p>Gerencie eventos, aprove fotos e veja estatísticas em tempo real.</p>
+                    <a href="dashboard-demo.html" class="feature-link">Testar →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Eventos Demo -->
+    <section id="eventos-demo" class="eventos-demo">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Exemplos Prontos</span>
+                <h2>Eventos de Demonstração</h2>
+                <p>Clique em qualquer evento para explorar</p>
+            </div>
+
+            <div class="eventos-grid" id="eventosGrid">
+                <!-- Eventos serão carregados via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Como Usar -->
+    <section id="como-usar" class="como-usar">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Guia Rápido</span>
+                <h2>Como Usar Esta Demo</h2>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>Explore os Eventos Demo</h3>
+                    <p>Clique em qualquer evento acima para ver a página pública com galeria de fotos.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>Teste o Upload</h3>
+                    <p>Na página do evento, clique em "Enviar Fotos" e teste o upload com suas próprias imagens.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>Crie Convites</h3>
+                    <p>Acesse o criador de convites e teste todos os 10 presets personalizáveis.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <h3>Gerencie no Dashboard</h3>
+                    <p>Veja o dashboard do organizador para aprovar fotos e ver estatísticas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Presets Preview -->
+    <section class="presets-preview">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Designs Profissionais</span>
+                <h2>10 Presets de Convites</h2>
+                <p>Todos personalizáveis com suas cores, textos e fotos</p>
+            </div>
+
+            <div class="presets-grid">
+                <div class="preset-preview" data-preset="1">
+                    <div class="preset-thumb">✨</div>
+                    <h4>Minimalista</h4>
+                </div>
+                <div class="preset-preview" data-preset="2">
+                    <div class="preset-thumb">💍</div>
+                    <h4>Casamento</h4>
+                </div>
+                <div class="preset-preview" data-preset="3">
+                    <div class="preset-thumb">🎯</div>
+                    <h4>Moderno</h4>
+                </div>
+                <div class="preset-preview" data-preset="4">
+                    <div class="preset-thumb">🌸</div>
+                    <h4>Floral</h4>
+                </div>
+                <div class="preset-preview" data-preset="5">
+                    <div class="preset-thumb">📸</div>
+                    <h4>Polaroid</h4>
+                </div>
+                <div class="preset-preview" data-preset="6">
+                    <div class="preset-thumb">🎉</div>
+                    <h4>Festa</h4>
+                </div>
+                <div class="preset-preview" data-preset="7">
+                    <div class="preset-thumb">🌙</div>
+                    <h4>Dark</h4>
+                </div>
+                <div class="preset-preview" data-preset="8">
+                    <div class="preset-thumb">📜</div>
+                    <h4>Vintage</h4>
+                </div>
+                <div class="preset-preview" data-preset="9">
+                    <div class="preset-thumb">👑</div>
+                    <h4>Premium</h4>
+                </div>
+                <div class="preset-preview" data-preset="10">
+                    <div class="preset-thumb">🎨</div>
+                    <h4>Criativo</h4>
+                </div>
+            </div>
+
+            <div class="presets-cta">
+                <a href="convite-demo.html" class="btn btn-primary btn-large">
+                    🎨 Testar Todos os Presets
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section class="cta-final">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Pronto Para Usar o Eternize?</h2>
+                <p>Esta é apenas uma demonstração. O sistema completo está pronto para produção!</p>
+                <div class="cta-buttons">
+                    <a href="evento-demo.html" class="btn btn-primary btn-large">
+                        🎉 Ver Evento ao Vivo
+                    </a>
+                    <a href="dashboard-demo.html" class="btn btn-secondary btn-large">
+                        📊 Acessar Dashboard
+                    </a>
+                    <a href="convite-demo.html" class="btn btn-secondary btn-large">
+                        🎨 Ver Presets
+                    </a>
+                </div>
+                <p class="cta-note">💡 Todos os dados são salvos localmente no seu navegador</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>✨ Eternize Demo</h3>
+                    <p>Demonstração interativa do Eternize v3</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Demo</h4>
+                    <ul>
+                        <li><a href="evento-demo.html">Evento Demo</a></li>
+                        <li><a href="convite-demo.html">Criar Convite</a></li>
+                        <li><a href="dashboard-demo.html">Dashboard</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Recursos</h4>
+                    <ul>
+                        <li><a href="#funcionalidades">Funcionalidades</a></li>
+                        <li><a href="#eventos-demo">Eventos Demo</a></li>
+                        <li><a href="#como-usar">Como Usar</a></li>
+                    </ul>
+                </div>
+                <div class="footer-info">
+                    <h4>Sobre</h4>
+                    <p>Esta é uma demonstração completa do Eternize v3</p>
+                    <p>Todos os dados são fictícios</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Eternize Demo. Versão de Demonstração.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/demo-data.js"></script>
+    <script src="js/demo-main.js"></script>
+</body>
+</html>

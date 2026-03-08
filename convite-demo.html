@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criar Convite - Eternize Demo</title>
+    <link rel="stylesheet" href="css/demo.css">
+    <link rel="stylesheet" href="css/convite-demo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Demo Banner -->
+    <div class="demo-banner">
+        <div class="container">
+            <span class="demo-icon">🎯</span>
+            <span class="demo-text">Modo Demonstração - Explore os 10 presets de convites!</span>
+            <button class="demo-reset" onclick="window.location.href='index.html'">
+                ← Voltar
+            </button>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <section class="convite-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">✨ Criador de Convites</span>
+                <h1>Escolha Seu Preset Favorito</h1>
+                <p>10 modelos profissionais prontos para personalizar</p>
+            </div>
+
+            <!-- Presets Grid -->
+            <div class="presets-showcase">
+                <!-- Preset 1: Minimalista Elegante -->
+                <div class="preset-card" onclick="selectPreset(1)">
+                    <div class="preset-preview preset-1">
+                        <div class="preset-content">
+                            <div class="preset-icon">✨</div>
+                            <h3>Casamento Ana & Lucas</h3>
+                            <p class="preset-date">15 de Dezembro, 2024</p>
+                            <div class="preset-qr">
+                                <div class="qr-placeholder">QR</div>
+                            </div>
+                            <p class="preset-message">Escaneie e compartilhe suas fotos</p>
+                        </div>
+                    </div>
+                    <div class="preset-info">
+                        <h4>Minimalista Elegante</h4>
+                        <p>Design clean e sofisticado</p>
+                    </div>
+                </div>
+
+                <!-- Preset 2: Casamento Clássico -->
+                <div class="preset-card" onclick="selectPreset(2)">
+                    <div class="preset-preview preset-2">
+                        <div class="preset-content">
+                            <div class="preset-icon">💍</div>
+                            <h3>Casamento Ana & Lucas</h3>
+                            <p class="preset-date">15 de Dezembro, 2024</p>
+                            <div class="preset-qr">
+                                <div class="qr-placeholder">QR</div>
+                            </div>
+                            <p class="preset-message">Compartilhe este momento conosco</p>
+                        </div>
+                    </div>
+                    <div class="preset-info">
+                        <h4>Casamento Clássico</h4>
+                        <p>Tradicional e romântico</p>
+                    </div>
+                </div>
+
+                <!-- Preset 3: Moderno Clean -->
+                <div class="preset-card" onclick="selectPreset(3)">
+                    <div class="preset-preview preset-3">
+                        <div class="preset-content">
+                            <div class="preset-icon">🎨</div>
+                            <h3>Casamento Ana & Lucas</h3>
+                            <p class="preset-date">15 de Dezembro, 2024</p>
+                            <div class="preset-qr">
+                                <div class="qr-placeholder">QR</div>
+                            </div>
+                            <p class="preset-message">Capture e compartilhe momentos</p>
+                        </div>
+                    </div>
+                    <div class="preset-info">
+                        <h4>Moderno Clean</h4>
+                        <p>Contemporâneo e vibrante</p>
+                    </div>
+                </div>
+
+                <!-- Preset 4: Romântico Floral -->
+                <div class="preset-card" onclick="selectPreset(4)">
+                    <div class="preset-preview preset-4">
+                        <div class="preset-content">
+                            <div class="preset-icon">🌸</div>
+                            <h3>Casamento Ana & Lucas</h3>
+                            <p class="preset-date">15 de Dezembro, 2024</p>
+                            <div class="preset-qr">
+                                <div class="qr-placeholder">QR</div>
+                            </div>
+                            <p class="preset-message">Eternize este momento especial</p>
+                        </div>
+                    </div>
+                    <div class="preset-info">
+                        <h4>Romântico Floral</h4>
+                        <p>Delicado e encantador</p>
+                    </div>
+                </div>
+
+                <!-- Preset 5: Estilo Polaroid -->
+                <div class="preset-card" onclick="selectPreset(5)">
+                    <div class="preset-preview preset-5">
+                        <div class="preset-content">
+                            <div class="preset-icon">📸</div>
+                            <h3>Casamento Ana & Lucas</h3>
+                            <p class="preset-date">15 de Dezembro, 2024</p>
+                            <div class="preset-qr">
+                                <div class="qr-placeholder">QR</div>
+                            </div>
+                            <p class="preset-message">Tire uma foto e compartilhe!</p>
+                        </div>
+                    </div>
+                    <div class="preset-info">
+                        <h4>Estilo Polaroid</h4>
+                        <p>Vintage e nostálgico</p>
+                    </div>
+                </div>
+
+                <!-- Preset 6: Estilo Festa -->
+                <div class="preset-card" onclick="selectPreset(6)">
+                    <div class="preset-preview preset-6">
+                        <div class="preset-content">
+                            <div class="preset-icon">🎉</div>
+                            <h3>Casamento Ana & Lucas</h3>
+                            <p class="preset-date">15 de Dezembro, 2024</p>
+                            <div class="preset-qr">
+                                <div class="qr-placeholder">QR</div>
+                            </div>
+                            <p class="preset-message">Vamos celebrar juntos!</p>
+                        </div>
+                    </div>
+                    <div class="preset-info">
+                        <h4>Estilo Festa</h4>
+                        <p>Alegre e festivo</p>
+                    </div>
+                </div>
+
+                <!-- Preset 7: Minimal Dark -->
+                <div class="preset-card" onclick="selectPreset(7)">
+                    <div class="preset-preview preset-7">
+                        <div class="preset-content">
+                            <div class="preset-icon">🌙</div>
+                            <h3>Casamento Ana & Lucas</h3>
+                            <p class="preset-date">15 de Dezembro, 2024</p>
+                            <div class="preset-qr">
+                                <div class="qr-placeholder">QR</div>
+                            </div>
+                            <p class="preset-message">Compartilhe suas memórias</p>
+                        </div>
+                    </div>
+                    <div class="preset-info">
+                        <h4>Minimal Dark</h4>
+                        <p>Elegante e moderno</p>
+                    </div>
+                </div>
+
+                <!-- Preset 8: Estilo Vintage -->
+                <div class="preset-card" onclick="selectPreset(8)">
+                    <div class="preset-preview preset-8">
+                        <div class="preset-content">
+                            <div class="preset-icon">🎭</div>
+                            <h3>Casamento Ana & Lucas</h3>
+                            <p class="preset-date">15 de Dezembro, 2024</p>
+                            <div class="preset-qr">
+                                <div class="qr-placeholder">QR</div>
+                            </div>
+                            <p class="preset-message">Capture momentos atemporais</p>
+                        </div>
+                    </div>
+                    <div class="preset-info">
+                        <h4>Estilo Vintage</h4>
+                        <p>Clássico e atemporal</p>
+                    </div>
+                </div>
+
+                <!-- Preset 9: Elegante Premium -->
+                <div class="preset-card" onclick="selectPreset(9)">
+                    <div class="preset-preview preset-9">
+                        <div class="preset-content">
+                            <div class="preset-icon">👑</div>
+                            <h3>Casamento Ana & Lucas</h3>
+                            <p class="preset-date">15 de Dezembro, 2024</p>
+                            <div class="preset-qr">
+                                <div class="qr-placeholder">QR</div>
+                            </div>
+                            <p class="preset-message">Faça parte desta celebração</p>
+                        </div>
+                    </div>
+                    <div class="preset-info">
+                        <h4>Elegante Premium</h4>
+                        <p>Luxuoso e sofisticado</p>
+                    </div>
+                </div>
+
+                <!-- Preset 10: Criativo com Moldura -->
+                <div class="preset-card" onclick="selectPreset(10)">
+                    <div class="preset-preview preset-10">
+                        <div class="preset-content">
+                            <div class="preset-icon">🖼️</div>
+                            <h3>Casamento Ana & Lucas</h3>
+                            <p class="preset-date">15 de Dezembro, 2024</p>
+                            <div class="preset-qr">
+                                <div class="qr-placeholder">QR</div>
+                            </div>
+                            <p class="preset-message">Eternize este momento</p>
+                        </div>
+                    </div>
+                    <div class="preset-info">
+                        <h4>Criativo com Moldura</h4>
+                        <p>Artístico e único</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Info Section -->
+            <div class="convite-info">
+                <div class="info-card">
+                    <span class="info-icon">🎨</span>
+                    <h3>Totalmente Personalizável</h3>
+                    <p>Escolha cores, fontes, mensagens e adicione sua foto</p>
+                </div>
+                <div class="info-card">
+                    <span class="info-icon">📱</span>
+                    <h3>QR Code Automático</h3>
+                    <p>Gerado automaticamente com link do seu evento</p>
+                </div>
+                <div class="info-card">
+                    <span class="info-icon">🖨️</span>
+                    <h3>Pronto para Imprimir</h3>
+                    <p>Download em alta qualidade (PNG/PDF)</p>
+                </div>
+            </div>
+
+            <!-- CTA -->
+            <div class="convite-cta">
+                <h2>Pronto para Criar Seu Convite?</h2>
+                <p>Na versão completa, você pode personalizar cada detalhe!</p>
+                <div class="cta-buttons">
+                    <a href="index.html" class="btn btn-primary btn-large">Ver Todos os Recursos</a>
+                    <a href="dashboard-demo.html" class="btn btn-secondary btn-large">Ver Dashboard</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p style="text-align: center; opacity: 0.8;">
+                Powered by <a href="index.html" style="color: white;">✨ Eternize Demo</a>
+            </p>
+            <p style="text-align: center; opacity: 0.6; margin-top: 10px;">
+                🎯 Modo Demonstração - Presets interativos
+            </p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/demo-data.js"></script>
+    <script src="js/convite-demo.js"></script>
+</body>
+</html>

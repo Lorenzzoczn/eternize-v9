@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evento Demo - Eternize</title>
+    <link rel="stylesheet" href="css/demo.css">
+    <link rel="stylesheet" href="css/evento-demo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Demo Banner -->
+    <div class="demo-banner">
+        <div class="container">
+            <span class="demo-icon">🎯</span>
+            <span class="demo-text">Modo Demonstração - Fotos sendo adicionadas automaticamente!</span>
+            <div class="demo-controls">
+                <button class="demo-btn" onclick="toggleAutoUpload()" id="toggleBtn">
+                    ⏸️ Pausar Simulação
+                </button>
+                <button class="demo-btn" onclick="resetDemo()">
+                    🔄 Resetar
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="evento-hero" id="eventoHero">
+        <div class="evento-hero-overlay"></div>
+        <div class="evento-hero-content">
+            <div class="evento-icon" id="eventoIcon">✨</div>
+            <h1 class="evento-title" id="eventoTitle">Carregando...</h1>
+            <p class="evento-date" id="eventoDate"></p>
+            <p class="evento-description" id="eventoDescription"></p>
+        </div>
+    </section>
+
+    <!-- Live Upload Notification -->
+    <div class="live-notification" id="liveNotification" style="display: none;">
+        <div class="notification-content">
+            <span class="notification-icon">📸</span>
+            <span class="notification-text"></span>
+        </div>
+    </div>
+
+    <!-- Stats Bar -->
+    <section class="stats-bar">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-icon">📸</span>
+                    <div class="stat-content">
+                        <span class="stat-number" id="totalFotos">0</span>
+                        <span class="stat-label">Fotos</span>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-icon">👥</span>
+                    <div class="stat-content">
+                        <span class="stat-number" id="totalPessoas">0</span>
+                        <span class="stat-label">Pessoas</span>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-icon">⏱️</span>
+                    <div class="stat-content">
+                        <span class="stat-number" id="tempoReal">Ao Vivo</span>
+                        <span class="stat-label">Tempo Real</span>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-icon">🔥</span>
+                    <div class="stat-content">
+                        <span class="stat-number" id="uploadRate">0</span>
+                        <span class="stat-label">Fotos/min</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upload Section -->
+    <section class="upload-section">
+        <div class="container">
+            <div class="upload-card">
+                <div class="upload-header">
+                    <h2>📸 Enviar Suas Fotos</h2>
+                    <p>Faça parte deste momento! Suas fotos aparecerão na galeria</p>
+                </div>
+
+                <div class="upload-demo-info">
+                    <div class="info-box">
+                        <span class="info-icon">🤖</span>
+                        <div class="info-content">
+                            <strong>Modo Simulação Ativo</strong>
+                            <p>Fotos estão sendo adicionadas automaticamente para demonstração</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="upload-options">
+                    <button class="upload-option-btn" onclick="simulateUpload()">
+                        <span class="option-icon">📷</span>
+                        <span>Simular Upload</span>
+                    </button>
+                    <button class="upload-option-btn" onclick="simulateMultipleUploads()">
+                        <span class="option-icon">🖼️</span>
+                        <span>Simular Múltiplos</span>
+                    </button>
+                </div>
+
+                <div class="upload-progress" id="uploadProgress" style="display: none;">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <p class="progress-text" id="progressText">Enviando...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-header">
+                <h2>🖼️ Galeria de Momentos</h2>
+                <div class="gallery-controls">
+                    <button class="gallery-btn active" onclick="filterGallery('all')">
+                        Todas (<span id="countAll">0</span>)
+                    </button>
+                    <button class="gallery-btn" onclick="filterGallery('recent')">
+                        Recentes (<span id="countRecent">0</span>)
+                    </button>
+                    <button class="gallery-btn" onclick="filterGallery('popular')">
+                        Populares (<span id="countPopular">0</span>)
+                    </button>
+                </div>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid" id="galleryGrid">
+                <div class="gallery-loading">
+                    <div class="loading-spinner"></div>
+                    <p>Carregando fotos...</p>
+                </div>
+            </div>
+
+            <!-- Empty State -->
+            <div class="gallery-empty" id="galleryEmpty" style="display: none;">
+                <div class="empty-icon">📸</div>
+                <h3>Aguardando Fotos</h3>
+                <p>As fotos começarão a aparecer em breve...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" style="display: none;">
+        <button class="lightbox-close" onclick="closeLightbox()">×</button>
+        <button class="lightbox-prev" onclick="showPrevPhoto()">‹</button>
+        <button class="lightbox-next" onclick="showNextPhoto()">›</button>
+        <div class="lightbox-content">
+            <img id="lightboxImage" src="" alt="Foto">
+            <div class="lightbox-info" id="lightboxInfo"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="evento-footer">
+        <div class="container">
+            <p>Powered by <a href="index.html">✨ Eternize Demo</a></p>
+            <p class="demo-note">🎯 Modo Demonstração - Fotos simuladas automaticamente</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/demo-data.js"></script>
+    <script src="js/evento-simulator.js"></script>
+</body>
+</html>

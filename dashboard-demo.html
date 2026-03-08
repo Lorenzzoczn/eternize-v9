@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Eternize Demo</title>
+    <link rel="stylesheet" href="css/demo.css">
+    <link rel="stylesheet" href="css/dashboard-demo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Demo Banner -->
+    <div class="demo-banner">
+        <div class="container">
+            <span class="demo-icon">🎯</span>
+            <span class="demo-text">Modo Demonstração - Dashboard do Organizador</span>
+            <button class="demo-reset" onclick="window.location.href='index.html'">
+                ← Voltar
+            </button>
+        </div>
+    </div>
+
+    <!-- Dashboard Section -->
+    <section class="dashboard-section">
+        <div class="dashboard-header">
+            <div class="container">
+                <div class="dashboard-title">
+                    <h1>📊 Meu Dashboard</h1>
+                    <div class="dashboard-actions">
+                        <button class="btn btn-primary" onclick="showCreateEventModal()">
+                            ➕ Criar Evento
+                        </button>
+                        <button class="btn btn-secondary" onclick="window.location.href='convite-demo.html'">
+                            🎨 Criar Convite
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <!-- Stats Cards -->
+            <div class="stats-cards">
+                <div class="stat-card">
+                    <div class="stat-card-icon primary">
+                        🎉
+                    </div>
+                    <div class="stat-card-content">
+                        <h3 id="totalEventos">3</h3>
+                        <p>Eventos Ativos</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-card-icon success">
+                        📸
+                    </div>
+                    <div class="stat-card-content">
+                        <h3 id="totalFotos">12</h3>
+                        <p>Fotos Recebidas</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-card-icon info">
+                        👥
+                    </div>
+                    <div class="stat-card-content">
+                        <h3 id="totalContribuidores">8</h3>
+                        <p>Contribuidores</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-card-icon warning">
+                        📊
+                    </div>
+                    <div class="stat-card-content">
+                        <h3 id="mediaFotos">4.0</h3>
+                        <p>Fotos por Evento</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Events List -->
+            <div class="events-list">
+                <div class="events-list-header">
+                    <h2>Meus Eventos</h2>
+                    <div class="events-filter">
+                        <button class="filter-btn active" onclick="filterEvents('all')">
+                            Todos
+                        </button>
+                        <button class="filter-btn" onclick="filterEvents('active')">
+                            Ativos
+                        </button>
+                        <button class="filter-btn" onclick="filterEvents('past')">
+                            Passados
+                        </button>
+                    </div>
+                </div>
+
+                <div id="eventsList">
+                    <!-- Events will be loaded here -->
+                </div>
+            </div>
+
+            <!-- Quick Actions -->
+            <div class="quick-actions">
+                <h2>Ações Rápidas</h2>
+                <div class="actions-grid">
+                    <div class="action-card" onclick="showCreateEventModal()">
+                        <span class="action-icon">➕</span>
+                        <h3>Novo Evento</h3>
+                        <p>Criar um novo evento</p>
+                    </div>
+
+                    <div class="action-card" onclick="window.location.href='convite-demo.html'">
+                        <span class="action-icon">🎨</span>
+                        <h3>Criar Convite</h3>
+                        <p>Gerar convite com QR</p>
+                    </div>
+
+                    <div class="action-card" onclick="showQRCodeModal()">
+                        <span class="action-icon">📱</span>
+                        <h3>Ver QR Codes</h3>
+                        <p>Acessar QR dos eventos</p>
+                    </div>
+
+                    <div class="action-card" onclick="showDownloadModal()">
+                        <span class="action-icon">⬇️</span>
+                        <h3>Baixar Fotos</h3>
+                        <p>Download em lote</p>
+                    </div>
+
+                    <div class="action-card" onclick="showStatsModal()">
+                        <span class="action-icon">📊</span>
+                        <h3>Estatísticas</h3>
+                        <p>Ver relatórios</p>
+                    </div>
+
+                    <div class="action-card" onclick="showSettingsModal()">
+                        <span class="action-icon">⚙️</span>
+                        <h3>Configurações</h3>
+                        <p>Gerenciar conta</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p style="text-align: center; opacity: 0.8;">
+                Powered by <a href="index.html" style="color: white;">✨ Eternize Demo</a>
+            </p>
+            <p style="text-align: center; opacity: 0.6; margin-top: 10px;">
+                🎯 Modo Demonstração - Dashboard interativo
+            </p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/demo-data.js"></script>
+    <script src="js/dashboard-demo.js"></script>
+</body>
+</html>
